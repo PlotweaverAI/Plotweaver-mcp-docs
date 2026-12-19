@@ -111,6 +111,7 @@ Add [`AGENTS.md`](AGENTS.md) to your project so your coding agent knows how to u
 | [Sign-in and security](docs/sign-in-and-security.md) | What happens when you connect an app |
 | [Troubleshooting](docs/troubleshooting.md) | Fixes for common problems |
 | [API documentation](https://github.com/PlotweaverAI/Plotweaver-api-docs) | Building PlotWeaver into your own product |
+| [Python SDK](https://github.com/PlotweaverAI/plotweaver-python) and [JavaScript SDK](https://github.com/PlotweaverAI/plotweaver-js) | `pip install plotweaver`, `npm install plotweaver` |
 
 ## Registry
 
