@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/PlotweaverAI/Plotweaver-mcp-docs/main/assets/banner.png" alt="PlotWeaver MCP server" width="100%"></p>
+
 # PlotWeaver MCP
 
 Speech, voice cloning, transcription, translation and dubbing for Nigerian and African languages, inside Claude, ChatGPT, Claude Code, Cursor, VS Code and any MCP client.
