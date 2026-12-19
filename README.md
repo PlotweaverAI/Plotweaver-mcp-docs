@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/PlotweaverAI/Plotweaver-mcp-docs/main/assets/banner.png" alt="PlotWeaver MCP server" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="PlotWeaver MCP server" width="100%"></p>
 
 # PlotWeaver MCP
 
