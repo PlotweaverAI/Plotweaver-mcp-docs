@@ -42,8 +42,6 @@ Ask for something PlotWeaver does, or mention PlotWeaver by name:
 
 Results play in the chat with the PlotWeaver player, with a download button for every file.
 
-<p align="center"><img src="../assets/screenshots/pidgin-dialogue.png" alt="A Pidgin dialogue with two speakers in the PlotWeaver player" width="640"></p>
-
 ## Disconnect
 
-Remove the plugin in ChatGPT, or delete the "ChatGPT connector" key in your PlotWeaver dashboard under **API Keys**.
+Remove the plugin in ChatGPT, or delete the "ChatGPT connector" key in your PlotWeaver app under **API Keys**.

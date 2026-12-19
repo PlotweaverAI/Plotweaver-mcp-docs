@@ -17,4 +17,4 @@ Set the key once in your shell profile:
 export PLOTWEAVER_API_KEY="pw_prod_..."
 ```
 
-Create keys in the [PlotWeaver dashboard](https://app.plotweaver.app) under **API Keys**. Claude, ChatGPT and Claude Code can also connect with **Sign in with PlotWeaver**, with no key at all: see the guides in [`../docs`](../docs).
+Create keys in the [PlotWeaver app](https://app.plotweaver.app) under **API Keys**. Claude, ChatGPT and Claude Code can also connect with **Sign in with PlotWeaver**, with no key at all: see the guides in [`../docs`](../docs).

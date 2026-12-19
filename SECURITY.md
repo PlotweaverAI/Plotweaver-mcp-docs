@@ -10,7 +10,7 @@ We acknowledge reports within two working days and keep you informed until the i
 
 - The MCP server at `https://mcp.plotweaver.app/mcp`, its sign-in pages and its upload and recording pages
 - The developer API at `https://api.plotweaver.app`
-- The dashboard at `https://app.plotweaver.app`
+- The app at `https://app.plotweaver.app`
 
 ## How connections are protected
 

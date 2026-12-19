@@ -21,7 +21,7 @@ Approve an unverified app only when you started the sign-in yourself, just now, 
 
 ### Disconnecting
 
-Delete the app's key (for example "ChatGPT connector") in the [dashboard](https://app.plotweaver.app) under **API Keys**. The app loses access at once, on every device. Removing the connector inside the app works too.
+Delete the app's key (for example "ChatGPT connector") in the [PlotWeaver app](https://app.plotweaver.app) under **API Keys**. The app loses access at once, on every device. Removing the connector inside the app works too.
 
 ## How it is built
 
@@ -44,4 +44,4 @@ Text from web pages, documents and transcripts is returned to the assistant as c
 
 ## Billing
 
-Every request runs on your own PlotWeaver account at your normal rates, exactly like an API call, and appears in your dashboard under the connector's key. Ask your assistant to "estimate the cost first" before a large job.
+Every request runs on your own PlotWeaver account at your normal rates, exactly like an API call, and appears in the PlotWeaver app under the connector's key. Ask your assistant to "estimate the cost first" before a large job.

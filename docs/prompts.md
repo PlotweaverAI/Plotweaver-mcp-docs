@@ -15,8 +15,6 @@ You don't need to name tools. Say what you want; your assistant picks the tools 
 | "Say our welcome message in Yoruba, Hausa, Igbo, Pidgin and English." | `speak_in_languages` translates and voices all five |
 | "Read this article aloud in Nigerian English: https://..." | `read_document` takes the article text, `estimate_cost` prices a long one first, then `speak` |
 
-<p align="center"><img src="../assets/screenshots/voiceover-clips.png" alt="Four voiceover clips, one per scene, each with its duration" width="640"></p>
-
 <p align="center"><em>'Make a Yoruba voiceover for my product video, one clip per scene.'</em></p>
 
 ## Listening

@@ -26,14 +26,14 @@ The key is wrong, deleted or rotated. In header-based setups, check the header n
   <details>
 <summary><strong>402: billing or payment</strong></summary>
 
-Your account needs an active plan or credit, or a payment failed. Open **Billing** in the [dashboard](https://app.plotweaver.app).
+Your account needs an active plan or credit, or a payment failed. Open **Billing** in the [PlotWeaver app](https://app.plotweaver.app).
 
 </details>
 
   <details>
 <summary><strong>429: too many requests</strong></summary>
 
-Your plan's requests per minute, or this month's allowance, is used up, or a voice engine is momentarily full. The assistant will be told when to retry. See [Limits](https://plotweaver.mintlify.app/reference/rate-limits).
+Your plan's requests per minute, or this month's allowance, is used up, or a voice engine is momentarily full. The assistant will be told when to retry. See [Limits](https://github.com/PlotweaverAI/Plotweaver-api-docs/blob/main/guides/limits.md).
 
 </details>
 

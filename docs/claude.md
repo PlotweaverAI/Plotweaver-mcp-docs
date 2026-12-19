@@ -49,11 +49,7 @@ Select **+** at the bottom left of the message box, then **Connectors**, and mak
 
 > Show me Yoruba voices for a delivery update.
 
-<p align="center"><img src="../assets/screenshots/voice-gallery.png" alt="The PlotWeaver voice gallery inside Claude" width="640"></p>
-
 > Read this in Yoruba with Adérónkẹ́'s voice: "Your order will arrive between 2 and 4 pm today."
-
-<p align="center"><img src="../assets/screenshots/yoruba-speech.png" alt="A Yoruba audio player inside Claude" width="640"></p>
 
 ## Your own voice, from your phone
 
@@ -65,4 +61,4 @@ Files you attach in Claude (audio, video, PDFs, Word documents) are sent to Plot
 
 ## Disconnect
 
-Remove PlotWeaver under **Customize > Connectors**, or delete the "Claude connector" key in your PlotWeaver dashboard under **API Keys**. Either one ends access at once.
+Remove PlotWeaver under **Customize > Connectors**, or delete the "Claude connector" key in your PlotWeaver app under **API Keys**. Either one ends access at once.
